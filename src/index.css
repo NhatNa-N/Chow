@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 24px;
+  color: rgba(0, 0, 0, 0.85);
+  overflow: auto;
+}
+
+
+.big-title {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+}
+
+.heading {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 600;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.sub-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.small-title {
+  font-size: 12px;
+  color: gray
+}
+
+
+.btn-title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+
+.text-gray {
+  @apply text-gray-400
+}
+
+.border-gray {
+  border: 2px solid #e5e7eb
+}
+
+@media (max-width: 640px) {
+
+  .heading {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 600;
+  }
+
+  .big-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .sub-title {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .btn-text {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+  }
+
+  .ant-picker-calendar-date {
+    height: 75px !important;
+  }
+}
+
+/*------------------------------------------------------------------------------------------------------------------------ */
+
+.bg-custom-sidebar {
+  background: linear-gradient(to top right, #FF770E, #C94300);
+}
+
+.ant-menu-light {
+  background-color: none !important;
+  background: none !important;
+}
+
+
+.custom-menu .ant-menu-item,
+.custom-menu .ant-menu-submenu-title {
+  color: white;
+  font-weight: 500;
+}
+
+.ant-menu-title-content {
+  text-align: start !important;
+}
+
+.ant-menu-submenu-selected>.ant-menu-submenu-title {
+  color: white !important;
+  font-weight: 500;
+}
+
+.custom-menu .ant-menu-item:hover,
+.custom-menu .ant-menu-submenu-title:hover {
+  color: white !important;
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.custom-menu .ant-menu-item-selected {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+
+.ai-content-green {
+  color: #03695E;
+
+  &:hover {
+    background-color: rgba(3, 105, 94, 0.1);
+    cursor: pointer;
+  }
+}
+
+.ai-content-orange {
+  color: #FE881C;
+
+  &:hover {
+    background-color: rgba(254, 136, 28, 0.1);
+    cursor: pointer;
+  }
+}
+
+.primary {
+  color: #FE881C;
+  font-weight: bold;
+}
+
+html body .bg-primary {
+  background-color: #FE881C !important;
+  color: white !important;
+
+  &:hover {
+    cursor: pointer;
+    background-color: rgba(254, 136, 28, 0.7);
+
+  }
+}
+
+.primary2 {
+  color: rgb(58 166 202 / 0.9);
+}
+
+
+.custom-select .ant-select-selection-item {
+  font-size: 10px;
+  /* text-xs */
+}
+
+@media (min-width: 1280px) {
+  .custom-select .ant-select-selection-item {
+    font-size: 1rem;
+    /* text-base */
+  }
+}
+
+.hover {
+  &:hover {
+    cursor: pointer;
+    opacity: 0.7;
+  }
+}
+
+.ant-tabs-nav-wrap {
+  @apply justify-center gap-5
+}
+
+.ant-picker-calendar-date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  /* để content nằm giữa chiều cao luôn */
+}
+
+/* Nếu muốn cả thứ đầu tuần (Mon, Tue...) cũng nằm giữa */
+.ant-picker-content th {
+  text-align: center !important;
+  padding-right: 0 !important;
+  font-weight: 500 !important;
+}
+
+.ant-picker-calendar-date-value {
+  text-align: center !important;
+}
+
+.custom-schedule-modal .ant-modal {
+  width: 90%;
+}
+
+@media (min-width: 1280px) {
+  .custom-schedule-modal .ant-modal {
+    width: 55%;
+  }
+}
+
+/* Nếu dùng CSS thường */
+.custom-radio-group .ant-radio-button-wrapper:not(.ant-radio-button-wrapper-checked) {
+  background-color: #FE881C;
+  /* red-400 */
+  color: white;
+  border: 1px solid #f0ac6c;
+}
+
+.custom-calendar .ant-picker-content {
+  border: 0 1px 1px 1px solid #d9d9d9;
+  padding: 8px;
+}
+
+/* Thêm border cho mỗi ngày */
+.custom-calendar .ant-picker-cell {
+  border: 1px solid #e0e0e0;
+  box-sizing: border-box;
+}
+
+/* Xóa margin trong ô ngày */
+.ant-picker-calendar-date {
+  margin: 0 !important;
+}
+
+/* Cái này dùng được với fullscreen */
+.ant-picker-calendar .ant-picker-content>thead {
+  display: none !important;
+}
+
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-menu-inline-collapsed>.ant-menu-item & :where(.css-dev-only-do-not-override-1d4w9r2).ant-menu-inline-collapsed>.ant-menu-submenu>.ant-menu-submenu-title {
+  padding-inline: 30% !important;
+}
+
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-menu-inline .ant-menu-item,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-menu-vertical .ant-menu-item,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-menu-inline .ant-menu-submenu-title,
+:where(.css-dev-only-do-not-override-1d4w9r2).ant-menu-vertical .ant-menu-submenu-title {
+  margin-inline: 0 !important;
+  width: auto !important;
+  padding-top: 4px !important;
+}
+
+.custom-modal .ant-modal-content {
+  padding: 0 !important;
+  border-radius: 16px !important;
+  overflow: auto;
+}
+
+.custom-close .ant-modal-close-x {
+  color: white !important;
+}
+
+.custom-modal .ant-modal-content {
+  border-radius: 1rem !important;
+  overflow: hidden;
+  z-index: 9999 !important;
+}
+
+.ant-modal-header {
+  margin-bottom: 0 !important;
+}
+
+.ant-upload-drag {
+  border: none !important;
+  box-shadow: none !important;
+  background: white !important;
+}
+
+.custom-footer .ant-modal-footer {
+  margin-top: 0 !important;
+}
+
+.ant-picker-calendar-date-today {
+  /* background-color: rgb(255, 227, 188) !important; */
+  /* border-color: #FE881C !important; */
+  border-top: 3px solid #FE881C !important;
+}
+
+:where(.ant-picker-calendar) .ant-picker-cell-selected .ant-picker-calendar-date-value {
+  color: black !important;
+  font-weight: bold !important;
+}
+
+.ant-picker-cell-in-view.ant-picker-cell-selected .ant-picker-calendar-date {
+  background-color: rgb(255, 244, 231) !important;
+}
+
+.ant-picker-calendar-date:hover {
+  background-color: rgb(250, 237, 219) !important;
+}
+
+:where(.ant-picker-dropdown) .ant-picker-month-panel .ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: #FE881C !important;
+
+}
